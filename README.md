@@ -30,7 +30,7 @@ An interactive four-page Power BI report on the Olist Brazilian e-commerce datas
 
 ## Key findings (2018 unless stated)
 
-- **Growth with a service problem.** Revenue is up 68.3% and orders up 70.8% against the same period of 2017, but the late-delivery rate rose from 6.6% (2017) to 9.4% (2018).
+- **Growth with a service problem.** For January to August, revenue is up 138.3% and orders up 137.3% on 2017, but the late-delivery rate rose from 4.2% to 9.4%. The Power BI cards show smaller changes (68.3% revenue) because they compare against January to October 2017.
 - **Lateness depends more on location than on product.** The ten worst states run at 16.0% to 24.2% late (AL, MA and CE are highest); the ten worst categories run at 9.7% to 13.9%. Only states and categories with 100+ orders are counted.
 - **Slow delivery goes with bad reviews.** Orders rated 1 star took 21.4 days on average, orders rated 5 stars 10.1 days. This is an association, not proof that delay alone causes the rating.
 - **Few customers return.** 97.0% of customers bought only once, repeat orders are 2.4% of orders, and month-1 retention is about 0.2% to 0.7% per monthly cohort.
@@ -40,6 +40,10 @@ An interactive four-page Power BI report on the Olist Brazilian e-commerce datas
 1. Target carrier and fulfilment fixes at the worst-hit states before changing anything product-specific.
 2. Send customers a delay notice before an order passes about 16 days (the average for 2-star orders is 16.5 days). The threshold is a suggestion, not a measured breakpoint.
 3. Run a re-engagement offer for the 26,770 customers who bought recently but only once (Recent One-time and High-Value Recent segments).
+
+## Tableau version
+
+The Executive Summary can be rebuilt in Tableau Public: [build guide](tableau/build_guide.md), with an export script in `tableau/`.
 
 ## Data
 
