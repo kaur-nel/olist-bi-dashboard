@@ -1,5 +1,12 @@
 # Olist E-commerce Dashboard (Power BI)
 
+<div align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="DAX" />
+  <img src="https://img.shields.io/badge/Power%20Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power Query" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+</div>
+
 An interactive four-page Power BI report on the Olist Brazilian e-commerce dataset: sales, delivery performance, customer retention, and three data-backed recommendations.
 
 **Walkthrough video (60 seconds):** [add Loom link here]
